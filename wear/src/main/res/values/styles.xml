@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cambia el "parent" en la siguiente línea -->
+    <style name="Theme.HeartMonitor" parent="Theme.AppCompat.NoActionBar">
+        <!-- Puedes añadir personalizaciones de color aquí si quieres -->
+    </style>
+</resources>

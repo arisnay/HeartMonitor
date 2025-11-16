@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable notification_background
+id btn_accept
+id btn_reject
+id group_data_received
+id tv_heart_rate_mobile
+id tv_incoming_data_title
+id tv_incoming_data_value
+layout activity_main
+style AppTheme

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.heartmonitor.mobile-debug-28:/drawable_notification_background.xml.flat",
+        "source": "com.example.heartmonitor.mobile-main-30:/drawable/notification_background.xml"
+    },
+    {
+        "merged": "com.example.heartmonitor.mobile-debug-28:/layout_activity_main.xml.flat",
+        "source": "com.example.heartmonitor.mobile-main-30:/layout/activity_main.xml"
+    }
+]
